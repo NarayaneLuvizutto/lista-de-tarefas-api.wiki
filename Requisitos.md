@@ -2,15 +2,10 @@
 
 RF01 - Cadastro de Usuários: O sistema deve permitir o cadastro de novos usuários informando “nome”, “email” e “senha”;
 RF02 - Autenticação: O sistema deve permitir o login de usuários via email e senha;
-
 RF03 - Inclusão de Tarefas: A API deve permitir incluir uma nova tarefa;
-
 RF04 - Exclusão de Tarefas: A API deve permitir excluir uma tarefa;
-
 RF05 - Edição de Tarefas: A API deve permitir editar uma tarefa;
-
 RF06 - Detalhes da Tarefa: Cada tarefa deve ter os campos "Descrição", "Detalhes", "Data";
-
 RF07 - Status da Tarefa: Ao incluir uma tarefa, a mesma deve possuir o status "Em aberto" e o usuário pode mudar a mesma para “Concluído”;
 RF08 - Lista de Tarefas em Aberto: O usuário deve conseguir ver uma lista com todas as tarefas em aberto;
 RF09 - Lista de Tarefas Concluídas: O usuário deve conseguir ver uma lista com todas as tarefas em concluídas;
