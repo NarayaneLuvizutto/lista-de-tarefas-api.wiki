@@ -1,7 +1,6 @@
 # 1. Requisitos Funcionais (RF)
 
 RF01 - Cadastro de Usuários: O sistema deve permitir o cadastro de novos usuários informando “nome”, “email” e “senha”;
-
 RF02 - Autenticação: O sistema deve permitir o login de usuários via email e senha;
 
 RF03 - Inclusão de Tarefas: A API deve permitir incluir uma nova tarefa;
